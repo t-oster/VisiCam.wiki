@@ -1,3 +1,5 @@
+These instructions are work in progress.
+
 ## Needed
 * Raspberry Pi 
 * Memory card
