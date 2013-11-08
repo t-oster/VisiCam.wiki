@@ -18,8 +18,7 @@ sudo apt-get install python-opencv (not sure if needed)
 sudo apt-get install ant
 sudo apt-get install openjdk-7-jdk
 ```
-Maybe you need to select the right java
-Run: 
+Select the right java (not sure if needed), run: 
 ```
 sudo update-alternatives --config java
 ```
@@ -29,7 +28,7 @@ select: "/usr/lib/jvm/java-7-openjdk-armhf/jre/bin/java"
 See: http://www.raspberrypi.org/camera
 
 ### Install VisiCam
-Run the following commands
+Run the following commands:
 ```
 cd ~
 git clone https://github.com/t-oster/VisiCam.git
@@ -52,7 +51,7 @@ Use the following values:
 * CaptureResult: capture.jpg
 
 ## Create enclusure
-Lasercut a enclosure like: 
+Lasercut an enclosure like: 
 http://www.thingiverse.com/thing:178628
 
 ## Configure
