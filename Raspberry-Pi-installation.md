@@ -9,12 +9,15 @@ These instructions are work in progress.
 * Enclosure
 
 ## Installation
-### Dependencies 
-Run the following commands 
+### Install OpenCV
+This is the tricky part. It has bin done this on Arch Linux through pacman. 
+Simply installing opencv-dev from the debian repositories (apt-get) doesn't work. 
+You could try to compile opencv yourself, following the following tuturial. 
+http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
+
+### Install Java and ant 
 ```
 sudo apt-get update
-sudo apt-get install libopencv-dev (not sure if needed)
-sudo apt-get install python-opencv (not sure if needed)
 sudo apt-get install ant
 sudo apt-get install openjdk-7-jdk
 ```
@@ -49,6 +52,7 @@ Use the following values:
 * Check "CustomCapture"
 * CaptureCommand: raspistill -n -w %w -h %h -o %f
 * CaptureResult: capture.jpg
+If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
 ## Create enclusure
 Lasercut an enclosure like: 
