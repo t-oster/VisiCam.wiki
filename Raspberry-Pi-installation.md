@@ -10,9 +10,9 @@ These instructions are work in progress.
 
 ## Installation
 ### Install OpenCV
-This is the tricky part. It has bin done this on Arch Linux through pacman. 
-Simply installing opencv-dev from the debian repositories (apt-get) doesn't work. 
-You could try to compile opencv yourself, following the following tuturial. 
+This is the tricky part. It has bin done this on Arch Linux through pacman.  
+Simply installing opencv-dev from the debian repositories (apt-get) doesn't work.  
+You could try to compile opencv yourself, following the following tuturial.  
 http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
 
 ### Install Java and ant 
