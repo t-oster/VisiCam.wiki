@@ -51,7 +51,7 @@ Use the following values:
 * OutputHeight: 576
 * Check "CustomCapture"
 * CaptureCommand: raspistill -n -w %w -h %h -o %f
-* CaptureResult: capture.jpg
+* CaptureResult: capture.jpg  
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
 ## Create enclusure
