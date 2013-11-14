@@ -9,13 +9,11 @@ These instructions are work in progress.
 * Enclosure
 
 ## Installation
-### Install OpenCV
-This is the tricky part. It has bin done this on Arch Linux through pacman.  
-Simply installing opencv-dev from the debian repositories (apt-get) doesn't work.  
-You could try to compile opencv yourself, following the following tuturial.  
-http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
+### Raspbian
+Install Arch Linux, I can really recommend the NOOBS install method
+http://www.raspberrypi.org/downloads
 
-### Install Java and ant 
+### Install Dependencies
 ```
 sudo apt-get update
 sudo apt-get install ant
