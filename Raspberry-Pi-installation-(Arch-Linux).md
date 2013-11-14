@@ -13,11 +13,17 @@ These instructions are work in progress.
 Install Arch Linux, I can really recommend the NOOBS install method
 http://www.raspberrypi.org/downloads
 
+Login using:  
+username: root  
+password: root  
+
 ### Install Dependencies
 ```
-sudo apt-get update
-sudo apt-get install ant
-sudo apt-get install openjdk-7-jdk
+pacman -Syu
+pacman -S gcc pkg-config
+pacman -S opencv
+pacman -S git
+pacman -S apache-ant 
 ```
 Select the right java (not sure if needed), run: 
 ```
@@ -26,7 +32,7 @@ sudo update-alternatives --config java
 select: "/usr/lib/jvm/java-7-openjdk-armhf/jre/bin/java"
 
 ### Install the Camera module
-See: http://www.raspberrypi.org/camera
+See: https://wiki.archlinux.org/index.php/Raspberry_Pi > camera
 
 ### Install VisiCam
 Run the following commands:
@@ -48,9 +54,10 @@ Use the following values:
 * OutputWidth: 720
 * OutputHeight: 576
 * Check "CustomCapture"
-* CaptureCommand: raspistill -n -w %w -h %h -o %f
+* CaptureCommand: raspistill -n -w %w -h %h -o %f  
+If you need to flip the camera image you can add _-vf_ and/or _-hf_.
 * CaptureResult: capture.jpg  
-If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
+
 
 ## Create enclusure
 Lasercut an enclosure like: 
