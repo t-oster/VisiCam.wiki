@@ -25,14 +25,9 @@ pacman -S opencv
 pacman -S git
 pacman -S apache-ant 
 ```
-Select the right java (not sure if needed), run: 
-```
-sudo update-alternatives --config java
-```
-select: "/usr/lib/jvm/java-7-openjdk-armhf/jre/bin/java"
 
 ### Install the Camera module
-See: https://wiki.archlinux.org/index.php/Raspberry_Pi > camera
+See: https://wiki.archlinux.org/index.php/Raspberry_Pi > Raspberry Pi Camera module
 
 ### Install VisiCam
 Run the following commands:
@@ -57,7 +52,6 @@ Use the following values:
 * CaptureCommand: raspistill -n -w %w -h %h -o %f  
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.
 * CaptureResult: capture.jpg  
-
 
 ## Create enclusure
 Lasercut an enclosure like: 
