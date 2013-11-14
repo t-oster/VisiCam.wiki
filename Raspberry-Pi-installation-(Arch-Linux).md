@@ -55,7 +55,9 @@ If you need to flip the camera image you can add _-vf_ and/or _-hf_.
 
 ## Create enclusure
 Lasercut an enclosure like: 
-http://www.thingiverse.com/thing:178628
+http://www.thingiverse.com/thing:183621
+Lasercut a mount like:
+http://www.thingiverse.com/thing:183627
 
 ## Configure
 1. Place 4 Markers (Circles within circles) at the corners of you laser-bed
