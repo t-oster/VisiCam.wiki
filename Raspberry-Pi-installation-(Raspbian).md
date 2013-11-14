@@ -15,7 +15,7 @@ http://www.raspberrypi.org/downloads
 
 ### Install OpenCV
 This is the tricky part. It has bin done this on Arch Linux through pacman, see:  
-https://github.com/t-oster/VisiCam.wiki.git
+https://github.com/t-oster/VisiCam.wiki.git  
 Simply installing opencv-dev from the debian repositories (apt-get) doesn't work.  
 You could try to compile opencv yourself, following the following tuturial.  
 http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
