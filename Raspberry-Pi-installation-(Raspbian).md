@@ -14,7 +14,8 @@ Install Raspbian, I can really recommend the NOOBS install method
 http://www.raspberrypi.org/downloads
 
 ### Compiling OpenCV
-This is the most tricky part. Simply installing opencv-dev from the debian repositories (apt-get) doesn't work. This version is probably to old. (One to double check) (Removing links after trying to install from repositories is very tricky, so be ready to start over when this doesn't work)
+This is the most tricky part. Simply installing opencv-dev from the debian repositories (apt-get) doesn't work. This version is to old. (Removing links after trying to install from repositories is very tricky, so be ready to start over when this doesn't work)
+Until at least OpenCV version 2.4.3 is in the repositories we need to compile OpenCV ourselves. 
 
 The following instructions mostly come from the following tutorial. See this tutorial for more background information. 
 http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
