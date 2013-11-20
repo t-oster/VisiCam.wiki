@@ -123,9 +123,9 @@ Press: `ctrl+o` and then `ctrl+x`
 sudo chmod +x visicam 
 sudo update-rc.d myscript.sh defaults
 ```
-More info: 
-https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian 
-http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server/ 
+More info:  
+https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian  
+http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server  
 
 ## Create enclusure
 Lasercut an enclosure like: 
