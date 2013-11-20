@@ -1,4 +1,5 @@
-These instructions are work in progress.
+These instructions are work in progress, it doesn't work yet, the installation on Raspbian was successfull, see: 
+https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-(Raspbian)
 
 ## Needed
 * Raspberry Pi 
