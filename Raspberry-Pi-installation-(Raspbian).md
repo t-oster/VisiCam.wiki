@@ -105,6 +105,28 @@ Use the following values:
 * CaptureResult: capture.jpg  
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
+### Autostart
+```
+cd /etc/init.d/
+sudo nano visicam
+```
+Paste the following:
+```
+#!/bin/sh
+
+# Start VisiCam
+cd /home/pi/VisiCam/
+java -jar dist/VisiCam.jar &
+```
+Press: `ctrl+o` and then `ctrl+x`
+```
+sudo chmod +x visicam 
+sudo update-rc.d myscript.sh defaults
+```
+More info: 
+https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian 
+http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server/ 
+
 ## Create enclusure
 Lasercut an enclosure like: 
 http://www.thingiverse.com/thing:183621
