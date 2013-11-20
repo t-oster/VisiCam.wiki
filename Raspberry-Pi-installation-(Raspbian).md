@@ -148,3 +148,10 @@ http://www.thingiverse.com/thing:183627
 1. For each Marker-Position (top-left...) select a rectangle on the image, where VisiCam should search the marker
 1. Save the configuration
 1. In VisiCut go to Preferences->Manage Lasercutters->Edit and enter the CameraURL, which is the VisiCam URL with /image at the end. If you have the latest version, you can just click "search" and all VisiCam instances in your Network should appear.
+1. Goto `Edit` > `Calibrate Camera...`. 
+1. Select your regular cutting profile.
+1. Lay something big under the lasercutter, like paper. 
+1. Lasercut the calibration page.
+1. Take a new capture.
+1. Drag the crosses over the lasercut crosses.
+1. Press ok. Next time you take a capture it should be the right size and position. 
