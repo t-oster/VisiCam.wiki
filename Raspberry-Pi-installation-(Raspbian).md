@@ -133,9 +133,9 @@ https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbia
 http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server  
 
 ## Create enclosure
-Lasercut an enclosure like: 
-http://www.thingiverse.com/thing:183621
-And mount this in the lasercutter with for example:
+Lasercut an enclosure like:  
+http://www.thingiverse.com/thing:183621  
+And mount this in the lasercutter with for example:  
 http://www.thingiverse.com/thing:183627
 
 ## Final VisiCam configuration
