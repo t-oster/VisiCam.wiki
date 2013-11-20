@@ -90,6 +90,10 @@ ant jar
 cp ~/javacv/target/javacv-linux-arm.jar ~/VisiCam/dist/lib/
 cp ~/javacv/target/javacv.jar ~/VisiCam/dist/lib/
 cp ~/javacv/target/javacpp.jar ~/VisiCam/dist/lib/
+```
+Start VisiCam:
+``` 
+cd ~/VisiCam/
 java -jar dist/VisiCam.jar
 ```
 
@@ -127,7 +131,7 @@ More info:
 https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian  
 http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server  
 
-## Create enclusure
+## Create enclosure
 Lasercut an enclosure like: 
 http://www.thingiverse.com/thing:183621
 And mount this in the lasercutter with for example:
