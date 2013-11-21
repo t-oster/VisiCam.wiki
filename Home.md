@@ -1,6 +1,6 @@
 Welcome to the VisiCam wiki!
 
-[Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-(Raspbian))
+[Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-on-Raspbian)
 
 ![Setup](http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/IMG_0210.JPG?m=1384960638)
 ![Setup2](http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/IMG_0212.JPG?m=1384960660)
