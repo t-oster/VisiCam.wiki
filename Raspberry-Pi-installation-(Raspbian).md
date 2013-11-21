@@ -9,7 +9,7 @@ These instructions are work in progress.
 * Enclosure
 
 ## Copy image
-An image of a 8GB SD card that contains VisiCam out of the box. 
+An image of a 8GB SD card that contains VisiCam out of the box.   
 http://fablabamersfoort.nl/downloads/visicam-pi-image.dmg
 
 ## Manual Installation
