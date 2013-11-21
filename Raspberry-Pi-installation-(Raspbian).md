@@ -8,7 +8,11 @@ These instructions are work in progress.
 * USB micro power cable
 * Enclosure
 
-## Installation
+## Copy image
+An image of a 8GB SD card that contains VisiCam out of the box. 
+http://fablabamersfoort.nl/downloads/visicam-pi-image.dmg
+
+## Manual Installation
 ### Raspbian
 Install Raspbian, I can really recommend the NOOBS install method
 http://www.raspberrypi.org/downloads
