@@ -110,8 +110,8 @@ Use the following values:
 * OutputWidth: 720
 * OutputHeight: 576
 * Check "CustomCapture"
-* CaptureCommand: raspistill -n -w %w -h %h -o %f
-* CaptureResult: capture.jpg  
+* CaptureCommand: raspistill -t 500 -n -w %w -h %h -o %f -vf -hf
+* CaptureResult: /run/shm/capture.jpg  
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
 ### Autostart
