@@ -1,6 +1,6 @@
-Lasercut an enclosure like:
-http://www.thingiverse.com/thing:183621
-And mount this in the lasercutter with for example:
+Lasercut an enclosure like:  
+http://www.thingiverse.com/thing:183621  
+And mount this in the lasercutter with for example:  
 http://www.thingiverse.com/thing:183627
 
 ##Result
