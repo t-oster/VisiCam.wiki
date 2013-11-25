@@ -1,6 +1,5 @@
-Lasercut an enclosure like:  
+You can mount the Raspberry Pi and camera module in a lasercutter with the following enclosure and mount:  
 http://www.thingiverse.com/thing:183621  
-And mount this in the lasercutter with for example:  
 http://www.thingiverse.com/thing:183627
 
 ##Result
