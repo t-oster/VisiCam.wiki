@@ -143,9 +143,8 @@ And mount this in the lasercutter with for example:
 http://www.thingiverse.com/thing:183627
 
 ## Final VisiCam configuration
-1. Place 4 Markers (Circles within circles) at the corners of you laser-bed
-1. Place a webcam over the laser-cutter, so that it's image contains all the markers
-1. Connect the webcam to a PC running VisiCam
+1. Print the visicam-marker.pdf file
+1. Place the 4 Markers (Circles within circles) at the corners of you laser-bed
 1. Go to you webbrowser and enter the VisiCam URL (is printed on the Command Line after starting)
 1. Click on "Get image from your webcam" to check if the camera is working and the markers are visible
 1. Click on "Show Configuration". Here you can specify the resolutions and more important:
