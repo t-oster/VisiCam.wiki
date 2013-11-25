@@ -1,4 +1,6 @@
-Welcome to the VisiCam wiki!
+VisiCam is a Java application, that turns a webcam into a VisiCut compatible network camera with marker detection and perspective correction. Uses OpenCV through JavaCV.
+
+http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/visicam-about.png?m=1385412280
 
 [Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-on-Raspbian)
 
