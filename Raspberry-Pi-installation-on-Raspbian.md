@@ -1,4 +1,6 @@
-These instructions are work in progress.
+These instructions are work in progress.  
+Currently receiving a image in VisiCut takes about 33 seconds, which is long, help is appreciated, see the following issue for more on that:
+https://github.com/t-oster/VisiCam/issues/7
 
 ## Needed
 * Raspberry Pi 
