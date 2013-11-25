@@ -102,7 +102,7 @@ cd ~/VisiCam/
 java -jar dist/VisiCam.jar
 ```
 
-### Configure VisiCam to use Raspberry Pi
+### Configure VisiCam to use Raspberry Pi camera
 Goto: localhost:8080/configPage.html
 Use the following values:
 * InputWidth: 720
@@ -116,21 +116,9 @@ If you need to flip the camera image you can add _-vf_ and/or _-hf_.
 
 ### Autostart
 ```
-cd /etc/init.d/
-sudo nano visicam
-```
-Paste the following:
-```
-#!/bin/sh
-
-# Start VisiCam
-cd /home/pi/VisiCam/
-java -jar dist/VisiCam.jar &
-```
-Press: `ctrl+o` and then `ctrl+x`
-```
-sudo chmod +x visicam 
-sudo update-rc.d myscript.sh defaults
+sudo cp ~/VisiCam/autostart.sh /etc/init.d/visicam
+sudo chmod +x /etc/init.d/visicam 
+sudo update-rc.d visicam defaults
 ```
 More info:  
 https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian  
