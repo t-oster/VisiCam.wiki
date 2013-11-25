@@ -6,7 +6,7 @@ These instructions are work in progress.
 * Camera module
 * Ethernet cable / wifi dongle
 * USB micro power cable
-* Enclosure
+* Enclosure & mount 
 
 ## Copy image
 An image of a 8GB SD card that contains VisiCam out of the box.   
