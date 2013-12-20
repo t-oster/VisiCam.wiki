@@ -1,6 +1,5 @@
-You can mount the Raspberry Pi and camera module in a lasercutter with the following enclosure and mount:  
-http://www.thingiverse.com/thing:183621  
-http://www.thingiverse.com/thing:183627
+You can mount the Raspberry Pi camera in a lasercutter with the following mount:  
+http://www.thingiverse.com/thing:208947
 
 ##Result
 ![Setup](http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/IMG_0210.JPG?m=1384960638)
