@@ -6,9 +6,11 @@ https://github.com/t-oster/VisiCam/issues/7
 * Raspberry Pi 
 * 8GB Memory card (4GB is not enough because of OpenCV compilation step)
 * Camera module
+* [Raspberry Pi Camera extension kit](
+http://www.bitwizard.nl/catalog/product_info.php?products_id=146&osCsid=brs89thhj79r9mvuh6jjnpgr46)
 * Ethernet cable / wifi dongle
 * USB micro power cable
-* Enclosure & mount 
+* [Mount](http://www.thingiverse.com/thing:208947)
 
 ## Copy image
 An image of a 8GB SD card that contains VisiCam out of the box.   
