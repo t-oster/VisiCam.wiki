@@ -62,8 +62,8 @@ Run the following commands:
 ```
 sudo apt-get install maven
 cd ~
-git clone https://github.com/bytedeco/javacv.git
-git clone https://github.com/bytedeco/javacpp.git
+git clone https://code.google.com/p/javacv/
+git clone https://code.google.com/p/javacpp/
 ```
 We then need to modify some files
 ```
