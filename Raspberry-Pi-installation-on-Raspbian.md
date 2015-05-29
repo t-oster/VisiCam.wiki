@@ -25,65 +25,71 @@ http://www.raspberrypi.org/downloads
 This is the most tricky part. Simply installing opencv-dev from the debian repositories (apt-get) doesn't work. This version is to old. (Removing links after trying to install from repositories is very tricky, so be ready to start over when this doesn't work)
 Until at least OpenCV version 2.4.3 is in the repositories we need to compile OpenCV ourselves. 
 
-The following instructions mostly come from the following tutorial. See this tutorial for more background information. 
-http://salaboy.com/2013/06/14/using-javacv-in-the-raspberry-pi-linux-arm/
-Run the following commands: 
-```
+The following instructions mostly come from the OpenCV documentation. See http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html for more background information.
+
+The compilation takes about 1 hour with 4 jobs in the compilation command as shown here:
+```Shell
 sudo apt-get update
-sudo apt-get install build-essential cmake pkg-config libpng12-0 libpng12-dev libpng++-dev libpng3 libpnglite-dev zlib1g-dbg zlib1g zlib1g-dev pngtools libtiff4-dev libtiff4 libtiffxx0c2 libtiff-tools libjpeg8 libjpeg8-dev libjpeg8-dbg libjpeg-progs ffmpeg libavcodec-dev libavformat-dev libgstreamer0.10-0-dbg libgstreamer0.10-0  libgstreamer0.10-dev libxine1-ffmpeg  libxine-dev libxine1-bin libunicap2 libunicap2-dev libdc1394-22-dev libdc1394-22 libdc1394-utils swig libv4l-0 libv4l-dev libavcodec53 libavformat53
-wget http://sourceforge.net/projects/opencvlibrary/files/latest/download
-mv download opencv-2.4.7.tar.gz
-tar -xvzf opencv-2.4.7.tar.gz
-cd opencv-2.4.5
+sudo apt-get install wget unzip build-essential cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
+wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/opencv-2.4.9.zip/download -O opencv-2.4.9.zip
+unzip opencv-2.4.9.zip
+cd opencv-2.4.9
 mkdir release
 cd release
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D BUILD_PYTHON_SUPPORT=OFF -D BUILD_EXAMPLES=OFF ..
-```
-Next we start the compilation, this will take (> 3hr) hours. 
-```
-make
-sudo make install
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make -j 4
+sudo make -j 4 install
 sudo ldconfig
 ```
 
-### Install Java and ant 
-```
-sudo apt-get install ant
-sudo apt-get install openjdk-7-jdk
-```
-Select the right java (not sure if needed), run: 
-```
-sudo update-alternatives --config java
-```
-select: "/usr/lib/jvm/java-7-openjdk-armhf/jre/bin/java"
+### Install ant
+Ant is required for the compilation of VisiCam.
 
-### Compile JavaCV
+```Shell
+sudo apt-get install ant
+```
+
+### Compile javacv / javacpp
+The compilation of javacv and javacpp does not run with all versions of Java (such as Oracle JDK 8). It runs correctly with OpenJDK 7, which needs to be installed temporarily for this purpose. There might be multiple versions of Java installed. It needs to be ensured that OpenJDK 7 is the default selected Java version.
+
+Install OpenJDK 7 and select OpenJDK 7 as default Java version:
+```Shell
+sudo apt-get install openjdk-7-jdk
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+```
+
+For javacv / javacpp Maven is needed. The sources are downloaded with git. Reset the sources to the old version 0.7 of javacv and javacpp since they are the recent working ones for our purpose. Two modifications to the source files need to be performed to run on the Raspberry Pi and these will be done with a sed command. Afterwards the compilation can be started.
+
 Run the following commands:
+```Shell
+sudo apt-get install maven sed
+git clone https://github.com/bytedeco/javacv.git
+git clone https://github.com/bytedeco/javacpp.git
+git --git-dir javacv/.git --work-tree=javacv reset --hard f3bb7aa577c0b427a88f927a2cea8ec505c31e22
+git --git-dir javacpp/.git --work-tree=javacpp reset --hard 1104907b29ff7b42b562c5495672a51f9a46af7c
+sed -r -i 's/link="opencv_core@.2.4", preload="tbb"\),/link="opencv_core@.2.4"\),/g' javacv/src/main/java/com/googlecode/javacv/cpp/opencv_core.java
+sed -r -i 's/-mfloat-abi=softfp/-mfloat-abi=hard/g' javacpp/src/main/resources/com/googlecode/javacpp/properties/linux-arm.properties
+mvn clean install -f javacpp/pom.xml -Dplatform.name=linux-arm
+mvn clean install -f javacv/pom.xml -Dplatform.name=linux-arm
 ```
-sudo apt-get install maven
-cd ~
-git clone https://code.google.com/p/javacv/
-git clone https://code.google.com/p/javacpp/
+
+Now the installation of OpenJDK 7 can be optionally removed again:
+```Shell
+sudo apt-get purge openjdk-7-jdk
+sudo apt-get purge openjdk-7-jre
+sudo apt-get purge openjdk-7-jre-headless
+sudo apt-get autoremove
 ```
-We then need to modify some files
-```
-nano javacv/src/main/java/com/googlecode/javacv/cpp/opencv_core.java
-```
-Using `ctrl+W` and `ctrl+T` navigate to line 124 and replace the following line:
-```
-@Platform(includepath=genericIncludepath, linkpath=genericLinkpath,
- include={"<opencv2/core/core.hpp>", "opencv_adapters.h"}, link="opencv_core@.2.4", preload="tbb"),
-```
-For: 
-```
-@Platform(includepath=genericIncludepath, linkpath=genericLinkpath,
- include={"<opencv2/core/core.hpp>", "opencv_adapters.h"}, link="opencv_core@.2.4"),
-```
-Compile and finish up using:
-```
-cd javacv
-mvn clean install -Dplatform.name=linux-arm
-sudo ln -s /usr/lib/jvm/java-6-openjdk-armhf/jre/lib/arm/server/libjvm.so libjvm.so.0
+
+### Install Oracle JDK 8
+There are notable differences regarding the performance of Java implementations. For VisiCam the Oracle JDK 8 showed the best performance.
+
+Install Oracle JDK 8 and select Oracle JDK 8 as default Java version:
+```Shell
+sudo apt-get install oracle-java8-jdk
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
 ```
 
 ### Install the Camera module
@@ -119,6 +125,7 @@ Use the following values:
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
 ### Autostart
+
 ```
 sudo cp ~/VisiCam/autostart.sh /etc/init.d/visicam
 sudo chmod +x /etc/init.d/visicam 
