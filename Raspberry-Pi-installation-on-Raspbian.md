@@ -50,6 +50,9 @@ sudo apt-get install ant
 ```
 
 ### Compile javacv / javacpp
+
+This step is optional, but it is highly recommended. Otherwise the compile script will use a fallback to use precompiled javacv / javacpp binaries for Raspbian. This might cause runtime errors.
+
 The compilation of javacv and javacpp does not run with all versions of Java (such as Oracle JDK 8). It runs correctly with OpenJDK 7, which needs to be installed temporarily for this purpose. There might be multiple versions of Java installed. It needs to be ensured that OpenJDK 7 is the default selected Java version.
 
 Install OpenJDK 7 and select OpenJDK 7 as default Java version:
@@ -98,18 +101,17 @@ See: http://www.raspberrypi.org/camera
 ### Install VisiCam
 Run the following commands:
 ```
-cd ~
 git clone https://github.com/t-oster/VisiCam.git
 cd VisiCam
-ant jar
-cp ~/javacv/target/javacv-linux-arm.jar ~/VisiCam/dist/lib/
-cp ~/javacv/target/javacv.jar ~/VisiCam/dist/lib/
-cp ~/javacv/target/javacpp.jar ~/VisiCam/dist/lib/
+./compile_raspbian.sh
 ```
 Start VisiCam:
 ``` 
-cd ~/VisiCam/
-java -jar dist/VisiCam.jar
+./start_raspbian.sh
+```
+Stop VisiCam:
+``` 
+./stop_raspbian.sh
 ```
 
 ### Configure VisiCam to use Raspberry Pi camera
@@ -127,13 +129,8 @@ If you need to flip the camera image you can add _-vf_ and/or _-hf_.
 ### Autostart
 
 ```
-sudo cp ~/VisiCam/autostart.sh /etc/init.d/visicam
-sudo chmod +x /etc/init.d/visicam 
-sudo update-rc.d visicam defaults
+./setup_service_raspbian.sh
 ```
-More info:  
-https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian  
-http://jonathonhill.net/2009-04-23/auto-start-a-shell-script-on-ubuntu-server  
 
 ## Mount Camera in lasercutter
 https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-camera-mount
