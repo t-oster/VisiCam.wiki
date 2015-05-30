@@ -99,16 +99,20 @@ sudo update-alternatives --config javac
 See: http://www.raspberrypi.org/camera
 
 ### Install VisiCam
+Compile VisiCam, asks for the path of manually compiled javacv / javacpp binaries. If this path is not specified, it uses a fallback and uses precompiled Raspbian binaries instead.
+
 Run the following commands:
 ```
 git clone https://github.com/t-oster/VisiCam.git
 cd VisiCam
 ./compile_raspbian.sh
 ```
+
 Start VisiCam:
 ``` 
 ./start_raspbian.sh
 ```
+
 Stop VisiCam:
 ``` 
 ./stop_raspbian.sh
@@ -127,6 +131,8 @@ Use the following values:
 If you need to flip the camera image you can add _-vf_ and/or _-hf_.  
 
 ### Autostart
+
+Creates a service in /etc/init.d and asks for required values to create it correctly:
 
 ```
 ./setup_service_raspbian.sh
