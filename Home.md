@@ -6,3 +6,7 @@ Using VisiCam and VisiCut you can retrieve an image of the lasercutter's working
 
 ## Installation
 [Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-on-Raspbian)
+
+## Mounting the camera in the lasercutter
+- [Epilog ??? mount for Raspberry Pi Camera module](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-camera-mount)
+- [Epilog/Cameo Zing mount for Logitech Pro 9000 camera](https://github.com/t-oster/VisiCam/wiki/Cameo-Zing-6030---Logitech-Pro-9000-Mount)
