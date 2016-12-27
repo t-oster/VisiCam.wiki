@@ -5,8 +5,8 @@ Using VisiCam and VisiCut you can retrieve an image of the lasercutter's working
 ![example](http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/visicam-about2.png?m=1385413507)
 
 ## Installation
-[Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-on-Raspbian)
-[Fedora Installation](https://github.com/t-oster/VisiCam/wiki/Fedora-Installation)
+- [Raspberry Pi installation (Raspbian)](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-installation-on-Raspbian)
+- [Fedora Installation](https://github.com/t-oster/VisiCam/wiki/Fedora-Installation)
 
 ## Mounting the camera in the lasercutter
 - [Epilog ??? mount for Raspberry Pi Camera module](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-camera-mount)
