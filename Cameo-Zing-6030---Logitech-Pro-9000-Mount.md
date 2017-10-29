@@ -9,6 +9,6 @@ You can mount the "Logitech Pro 9000 Webcam" on a lasercutter (designed for "Cam
  - bend the camera mount (about 80° (angle) and a bit to the right side)
 
 ## Result
-![top](https://macgyver.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/top.jpg)
-![camera](https://macgyver.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/camera.jpg)
-![closed](https://macgyver.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/closed.jpg)
+![top](https://user.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/top.jpg)
+![camera](https://user.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/camera.jpg)
+![closed](https://user.fablab.fau.de/~ev80uhys/VisiCam/CameoZing6030-LogitechPro9000Mount/img/closed.jpg)
