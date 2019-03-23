@@ -12,9 +12,9 @@ Control how much inside/outside the markers can be seen in the output image.
 
 100 = The output is exactly the rectangle-like area between the markers
 
-less than 100, e.g. 50 = The output is zoomed out, you can also see a border around the marker
+more than 100, e.g. 200 = The output is zoomed in, only a small area in the middle is shown
 
-less than 100, e.g. 200 = The output is zoomed in, only a small area in the middle is shown
+less than 100, e.g. 50 = The output is zoomed out, you can also see the area outside of "the marker rectangle"
 
 
 ## ...
