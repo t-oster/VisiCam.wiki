@@ -10,7 +10,8 @@ Using VisiCam and VisiCut you can retrieve an image of the lasercutter's working
 - [Fedora Installation](https://github.com/t-oster/VisiCam/wiki/Fedora-Installation)
 
 ## Usage
-- [Usage information in the README file](https://github.com/t-oster/VisiCam/blob/master/README.md#usage) 
+- [General usage information in the README file](https://github.com/t-oster/VisiCam/blob/master/README.md#usage) 
+- [Configuration](https://github.com/t-oster/VisiCam/wiki/Configuration) 
 
 ### Placing markers in the lasercutter
 For a first test, you can just tape the markers somewhere near the edges of your lasercutter bed, but keep the following in mind for a professional set-up:
