@@ -16,7 +16,8 @@ Using VisiCam and VisiCut you can retrieve an image of the lasercutter's working
 ### Placing markers in the lasercutter
 For a first test, you can just tape the markers somewhere near the edges of your lasercutter bed, but keep the following in mind for a professional set-up:
   - The markers must not move relative to the lasercutter, so fix them with glue or something similar.
-  - Due to technical limitations, only the rectangle between the markers will be usable. It is okay if the markers are outside of the laser bed or not exactly placed in a rectangle, this is compensated by the calibration in VisiCut.
+  - In the standard setting (Zoom Output = 100%), only the rectangle between the markers will be usable. Otherwise you need to change to a smaller value (e.g., 75%).
+  - It is okay if the markers are outside of the laser bed or not exactly placed in a rectangle, this is compensated by the calibration in VisiCut.
   - The markers should be roughly on the Z-level in which the laser is focused, and should not move in the Z-axis. Otherwise, you will have to repeat calibration whenever you move the camera relative to the lasercutter. (In that case, you don't need VisiCam. Any network-accessible webcam will be enough.)
  - For most lasercutters, the bed can be moved up and down for focusing (Z-axis). Because of that, it's not the best idea to fix the markers to the laser bed, because for very thick materials you move the bed so much that the camera calibration is no longer accurate. It is better to put the markers somewhere outside of the bed, but roughly at the Z-level on which the laser is focused. For example you could glue the markers to the side of your lasercutter, left and right of the movable bed.
 
