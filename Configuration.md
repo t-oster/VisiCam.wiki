@@ -2,6 +2,7 @@
 
 For general information, have a look at the [VisiCam Wiki start page](https://github.com/t-oster/VisiCam/wiki).
 
+Open your VisiCam URL with the web browser. From there you can open the configuration.
 
 ## Marker position
 Select which marker (e.g. top-left), then click and drag in the image to select a not too large area in which the marker is searched. Repeat for all four markers. Save and go back to the main page.
