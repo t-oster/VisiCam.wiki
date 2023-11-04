@@ -4,7 +4,12 @@ For general information, have a look at the [VisiCam Wiki start page](https://gi
 
 
 ## Marker position
-Select which marker (e.g. top-left), then click and drag in the image to select a not too large area in which the marker is searched. Repeat for all four markers.
+Select which marker (e.g. top-left), then click and drag in the image to select a not too large area in which the marker is searched. Repeat for all four markers. Save and go back to the main page.
+
+The result should like this:
+![Camera image](https://user-images.githubusercontent.com/1520891/52533393-85083380-2d33-11e9-8adb-369d7c6911b1.jpg)
+
+
 
 ## Zoom Output image (Percent)
 
