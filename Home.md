@@ -23,8 +23,7 @@ For a first test, you can just tape the markers somewhere near the edges of your
   - The markers should be roughly on the Z-level in which the laser is focused, and should not move in the Z-axis. Otherwise, you will have to repeat calibration whenever you move the camera relative to the lasercutter. (In that case, you don't need VisiCam. Any network-accessible webcam will be enough.)
  - For most lasercutters, the bed can be moved up and down for focusing (Z-axis). Because of that, it's not the best idea to fix the markers to the laser bed, because for very thick materials you move the bed so much that the camera calibration is no longer accurate. It is better to put the markers somewhere outside of the bed, but roughly at the Z-level on which the laser is focused. For example you could glue the markers to the side of your lasercutter, left and right of the movable bed.
 
-#### Epilog Zing
-If you have an Epilog Zing lasercutter, one possibility is to place the markers on the metallic Z-axis holders. Feel free to upload a lasercut design for a marker holder.
+- for Epilog Zing 24: Put the markers on top of the metallic Z-axis holders: [photo](https://codeberg.org/FabLab_Chemnitz/epilog-zing-24/src/branch/main/Marker%20Attachment%20VisiCam/IMG_20250604_193918.jpg) / [design files](https://codeberg.org/FabLab_Chemnitz/epilog-zing-24/src/branch/main/Marker%20Attachment%20VisiCam) 
 
 ## Mounting the camera
 If your lasercutter is in a mostly fixed location, you can just mount the camera to the ceiling.
@@ -32,7 +31,7 @@ If your lasercutter is in a mostly fixed location, you can just mount the camera
 If it is portable, you can also mount the camera to the lasercutter:
 - [Epilog ??? mount for Raspberry Pi Camera module](https://github.com/t-oster/VisiCam/wiki/Raspberry-Pi-camera-mount)
 - [Epilog/Cameo Zing mount for Logitech Pro 9000 camera](https://github.com/t-oster/VisiCam/wiki/Cameo-Zing-6030---Logitech-Pro-9000-Mount)
-
+- [Epilog/Cameo Zing 24 mount for ELP-USBFHD06H-SFV](https://codeberg.org/FabLab_Chemnitz/epilog-zing-24/src/branch/main/Camera%20Mount%20%28Model%20ELP-USBFHD06H-SFV%29%20VisiCam)
 
 ## Extending this documentation
 If you have any improvements, feel free to edit this page (use the "Edit" button, requires a free GitHub account). If you find a bug in VisiCam or cannot find information, please open an [issue](https://github.com/t-oster/VisiCam/issues). VisiCut is a volunteer project, so it cannot become better without your participation -- Feel free to contribute what you learned to make it easier for the next user!
